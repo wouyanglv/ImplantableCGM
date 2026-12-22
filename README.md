@@ -1,6 +1,6 @@
 ## Overview
 
-This repository provides the hardware design files, embedded firmware, and PC application software for a miniaturized wireless implantable electrochemical sensing platform developed for small-animal research.
+This repository provides the hardware design files, embedded firmware, and PC application software for a miniaturized wireless implantable electrochemical sensing platform developed for small-animal research by the Bio-Integrated Microsystems Group (Principal Investigator: Prof. Wei Ouyang) at Dartmouth College.
 
 The platform is designed for chronoamperometric measurements and can be adapted to monitor glucose and other biochemical analytes using appropriate electrochemical sensors.
 
